@@ -63,5 +63,44 @@
             "sulkusyy": "Tekoälyn ennenaikainen myynti: Uutinen \"Trump Cheers the “Biggest Drop in Gasoline in 18 Years\" on merkittävä negatiivinen fundamentaalinen signaali Chevronille, ja Trefisin analyysi varoittaa, että Chevronin hedge toimii vain öljyn nousun aikana. Nämä viittaavat vakavaan uutisriskiin, joten positio suljetaan ennenaikaisesti."
         }
     ],
-    "toimeksiannot": []
+    "toimeksiannot": [
+        {
+            "ticker": "MSFT",
+            "sektori": "Technology",
+            "pisteet": 8,
+            "signaali_pvm": "2026-12-02",
+            "signaalihinta": 474.61,
+            "sl": 451.35,
+            "tp": 544.38,
+            "rr_signaali": 3.0,
+            "vipu": 4,
+            "vipu_perustelu": "Kohtuullinen volatiliteetti (ATR 3.3 %) ja SL‑etäisyys 4.9 % (noin 1,5 × ATR) sekä 56 pv odotus ennen seuraavaa tulosjulkaisua suosivat maltillista vipua.",
+            "rsi": 34.1,
+            "muutos": -0.18,
+            "sma200": 444.92,
+            "fundamentit": "Liikevaihdon kasvu 18.8 % ja EPS‑kasvu 32.3 % osoittavat vahvaa kasvua. Operatiivinen marginaali 47.1 % ja nettomarginaali 41.2 % sekä ROE 34.2 % kertovat erinomaisesta kannattavuudesta. Forward‑PE 19.59 ja PEG 1.54 viittaavat kohtuulliseen arvostukseen, velka/omapääoma‑suhde on 28.5 % ja current ratio 1.225.",
+            "dipin_syy": "Lyhyen aikavälin myyntipaine, mahdollisesti AI‑talven pelko ja tekninen myynti RSI:n 34.1‑arvon perusteella.",
+            "riskit": "1) Lähestyvä tulosjulkaisu (56 pv) voi aiheuttaa volatiliteettia. 2) AI‑sektorin mahdollinen 'AI‑talvi' voi painaa osaketta.",
+            "katalyytti": "Positiivinen tulos tai vahvistus AI‑kasvustrategiasta voisi nostaa kurssia merkittävästi."
+        },
+        {
+            "ticker": "TYRES.HE",
+            "sektori": "Consumer Cyclical",
+            "pisteet": 7,
+            "signaali_pvm": "2026-12-02",
+            "signaalihinta": 12.59,
+            "sl": 12.07,
+            "tp": 14.16,
+            "rr_signaali": 3.0,
+            "vipu": 3,
+            "vipu_perustelu": "Matala volatiliteetti (ATR 2.8 %) ja SL‑etäisyys 4.1 % tekevät 3‑vipun sopivaksi, eikä merkittävää tapahtumariskia ole lähiaikoina.",
+            "rsi": 33.3,
+            "muutos": -0.94,
+            "sma200": 12.7,
+            "fundamentit": "Liikevaihdon kasvu on 4.4 % ja EPS:n kasvu 3.169‑kertainen, mutta kannattavuus on heikko (operatiivinen marginaali 6.2 %, nettomarginaali 2.6 %) ja ROE vain 3.2 %. Velka/pääoma‑suhde on 85.9 % ja trailing‑PE 46.6, mikä viittaa arvostuksen korkeuteen, vaikka forward‑PE on 14.5. Vapaa kassavirta on positiivinen (≈99 M) ja current ratio 1.7.",
+            "dipin_syy": "Viimeinen EPS‑yllätys -19.3 % yhdistettynä korkeaan trailing‑PE:hen on aiheuttanut myyntipaineen.",
+            "riskit": "Tulospäivä 69 päivän päästä voi aiheuttaa kurssin hyppäyksen; korkea beta 1.341 lisää markkinariskin.",
+            "katalyytti": "Positiivinen tulosjulkistus tai vahva Hakkapeliitta‑teknologia, joka nostaa analyytikoiden tavoitehintaa 13.42 $."
+        }
+    ]
 }
