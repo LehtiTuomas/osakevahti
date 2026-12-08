@@ -93,7 +93,7 @@
             "tavoite": 14.16,
             "pvm": "2026-12-03",
             "baripvm": "2026-12-02",
-            "viimeksi_tarkistettu": "2026-12-04",
+            "viimeksi_tarkistettu": "2026-12-08",
             "sektori": "Consumer Cyclical",
             "pisteet": 7,
             "osavoitto_kotiutettu": false,
@@ -103,5 +103,25 @@
             "sulkusyy": ""
         }
     ],
-    "toimeksiannot": []
+    "toimeksiannot": [
+        {
+            "ticker": "MSFT",
+            "sektori": "Technology",
+            "pisteet": 8,
+            "signaali_pvm": "2026-12-07",
+            "signaalihinta": 458.57,
+            "sl": 434.15,
+            "tp": 531.84,
+            "rr_signaali": 3.0,
+            "vipu": 4,
+            "vipu_perustelu": "ATR 3.6 % ja SL 5.3 % etäisyys, volatiliteetti kohtuullinen eikä tulosjulkistus lähestymässä.",
+            "rsi": 32.6,
+            "muutos": 1.9,
+            "sma200": 445.88,
+            "fundamentit": "Liikevaihdon kasvu 18.8 % ja EPS‑kasvu 32.3 % osoittavat vahvaa kasvua. Operatiivinen marginaali 47.1 % ja nettomarginaali 41.2 % kertovat erinomaisesta kannattavuudesta. Arvostus on kohtuullinen (forward PE 18.95, PEG 1.48) ja velka/oma pääoma 28.5 % on hallittavissa.",
+            "dipin_syy": "Markkinasentimentti heikentynyt AI‑kustannuspelkojen ja Nvidia‑heikennyksen takia, mikä on vetänyt teknologia‑osakkeita alas.",
+            "riskit": "1) Teknologia‑sektorin laajempi heikkeneminen, 2) Mahdollinen AI‑kustannusten hidastuminen.",
+            "katalyytti": "Positiivinen AI‑kasvu tai odotettua parempi tulosraportti voisi nostaa kurssia."
+        }
+    ]
 }
