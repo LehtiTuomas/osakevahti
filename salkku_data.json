@@ -1,5 +1,5 @@
 {
-    "kassa": 2338.8634892119,
+    "kassa": 2647.030346354757,
     "alkupääoma": 3000.0,
     "positiot": [
         {
@@ -89,19 +89,39 @@
             "vipu": 3,
             "ostohinta": 12.6,
             "panos": 449.41,
-            "stop_loss": 12.07,
+            "stop_loss": 12.6,
             "tavoite": 14.16,
             "pvm": "2026-12-03",
             "baripvm": "2026-12-02",
-            "viimeksi_tarkistettu": "2026-12-08",
+            "viimeksi_tarkistettu": "2026-12-10",
             "sektori": "Consumer Cyclical",
             "pisteet": 7,
-            "osavoitto_kotiutettu": false,
+            "osavoitto_kotiutettu": true,
             "aloitus_perustelu": "<b>Fundamentit (7/10):</b> Liikevaihdon kasvu on 4.4 % ja EPS:n kasvu 3.169‑kertainen, mutta kannattavuus on heikko (operatiivinen marginaali 6.2 %, nettomarginaali 2.6 %) ja ROE vain 3.2 %. Velka/pääoma‑suhde on 85.9 % ja trailing‑PE 46.6, mikä viittaa arvostuksen korkeuteen, vaikka forward‑PE on 14.5. Vapaa kassavirta on positiivinen (≈99 M) ja current ratio 1.7.<br><b>Dipin syy:</b> Viimeinen EPS‑yllätys -19.3 % yhdistettynä korkeaan trailing‑PE:hen on aiheuttanut myyntipaineen.<br><b>Riskit:</b> Tulospäivä 69 päivän päästä voi aiheuttaa kurssin hyppäyksen; korkea beta 1.341 lisää markkinariskin.<br><b>Katalyytti:</b> Positiivinen tulosjulkistus tai vahva Hakkapeliitta‑teknologia, joka nostaa analyytikoiden tavoitehintaa 13.42 $.<br><b>Vipu x3:</b> Matala volatiliteetti (ATR 2.8 %) ja SL‑etäisyys 4.1 % tekevät 3‑vipun sopivaksi, eikä merkittävää tapahtumariskia ole lähiaikoina. (knock-out ≈ 33 % alempana, SL 4.2 %)<br><b>Tekninen:</b> RSI 33.3, päivä -0.94 %, SMA200 12.7. SL 12.07 (1,5×ATR / swing low), TP 14.16 (vastustaso).<br><b>Toteutus:</b> signaali 2026-12-02 sulku 12.59, täyttö avaushinnalla 12.60 (gap +0.08 %), R/R toteutuksessa 1:2.94. Riski 57 € (2 % salkusta).",
-            "toteutunut_tulos_eur": 0.0,
+            "toteutunut_tulos_eur": 83.46185714285716,
             "toteutunut_tulos_pct": 0.0,
             "sulkusyy": ""
         }
     ],
-    "toimeksiannot": []
+    "toimeksiannot": [
+        {
+            "ticker": "INVE-B.ST",
+            "sektori": "Financial Services",
+            "pisteet": 7,
+            "signaali_pvm": "2026-12-10",
+            "signaalihinta": 408.45,
+            "sl": 398.09,
+            "tp": 437.98,
+            "rr_signaali": 2.85,
+            "vipu": 3,
+            "vipu_perustelu": "Kohtalainen volatiliteetti (ATR 1.7 % hinnasta), SL 2.5 % etäisyys ja 43 päivän välinen tulosjulkistus vaativat matalan vivun.",
+            "rsi": 38.6,
+            "muutos": -2.18,
+            "sma200": 393.14,
+            "fundamentit": "Liikevaihdon ja EPS:n kasvu ovat negatiivisia (-0.608 ja -0.801), mutta operointi‑ ja nettomarginaalit ovat erittäin korkeat (0.789 ja 0.760). Trailing‑PE on 5.857 ja PEG 0.88, mikä viittaa aliarvostukseen, kun taas velka/oma‑pääoma on 11.575, mikä on huolestuttavaa.",
+            "dipin_syy": "Laskua todennäköisesti selittää viimeaikaiset Q3‑tuloksen heikkeneminen, kuten uutisissa mainitaan.",
+            "riskit": "Mahdollinen tulosjulkistuksen aiheuttama gap‑riski ja korkea velkaantuneisuus.",
+            "katalyytti": "Nousua voisi laukaista, jos markkinat tunnistavat alhaisen PE‑arvon ja vahvan vapaan kassavirran tai jos tulos yllättää positiivisesti."
+        }
+    ]
 }
