@@ -1,5 +1,5 @@
 {
-    "kassa": 2647.030346354757,
+    "kassa": 1767.8503463547572,
     "alkupääoma": 3000.0,
     "positiot": [
         {
@@ -93,7 +93,7 @@
             "tavoite": 14.16,
             "pvm": "2026-12-03",
             "baripvm": "2026-12-02",
-            "viimeksi_tarkistettu": "2026-12-10",
+            "viimeksi_tarkistettu": "2026-12-11",
             "sektori": "Consumer Cyclical",
             "pisteet": 7,
             "osavoitto_kotiutettu": true,
@@ -101,27 +101,66 @@
             "toteutunut_tulos_eur": 83.46185714285716,
             "toteutunut_tulos_pct": 0.0,
             "sulkusyy": ""
+        },
+        {
+            "id": 6,
+            "ticker": "INVE-B.ST",
+            "tila": "AVOIN",
+            "vipu": 3,
+            "ostohinta": 401.45,
+            "panos": 879.18,
+            "stop_loss": 398.09,
+            "tavoite": 437.98,
+            "pvm": "2026-12-11",
+            "baripvm": "2026-12-10",
+            "viimeksi_tarkistettu": "2026-12-11",
+            "sektori": "Financial Services",
+            "pisteet": 7,
+            "osavoitto_kotiutettu": false,
+            "aloitus_perustelu": "<b>Fundamentit (7/10):</b> Liikevaihdon ja EPS:n kasvu ovat negatiivisia (-0.608 ja -0.801), mutta operointi‑ ja nettomarginaalit ovat erittäin korkeat (0.789 ja 0.760). Trailing‑PE on 5.857 ja PEG 0.88, mikä viittaa aliarvostukseen, kun taas velka/oma‑pääoma on 11.575, mikä on huolestuttavaa.<br><b>Dipin syy:</b> Laskua todennäköisesti selittää viimeaikaiset Q3‑tuloksen heikkeneminen, kuten uutisissa mainitaan.<br><b>Riskit:</b> Mahdollinen tulosjulkistuksen aiheuttama gap‑riski ja korkea velkaantuneisuus.<br><b>Katalyytti:</b> Nousua voisi laukaista, jos markkinat tunnistavat alhaisen PE‑arvon ja vahvan vapaan kassavirran tai jos tulos yllättää positiivisesti.<br><b>Vipu x3:</b> Kohtalainen volatiliteetti (ATR 1.7 % hinnasta), SL 2.5 % etäisyys ja 43 päivän välinen tulosjulkistus vaativat matalan vivun. (knock-out ≈ 33 % alempana, SL 0.8 %)<br><b>Tekninen:</b> RSI 38.6, päivä -2.18 %, SMA200 393.14. SL 398.09 (1,5×ATR / swing low), TP 437.98 (vastustaso).<br><b>Toteutus:</b> signaali 2026-12-10 sulku 408.45, täyttö avaushinnalla 401.45 (gap -1.71 %), R/R toteutuksessa 1:10.87. Riski 59 € (2 % salkusta).",
+            "toteutunut_tulos_eur": 0.0,
+            "toteutunut_tulos_pct": 0.0,
+            "sulkusyy": ""
         }
     ],
     "toimeksiannot": [
         {
-            "ticker": "INVE-B.ST",
+            "ticker": "INGA.AS",
             "sektori": "Financial Services",
-            "pisteet": 7,
-            "signaali_pvm": "2026-12-10",
-            "signaalihinta": 408.45,
-            "sl": 398.09,
-            "tp": 437.98,
-            "rr_signaali": 2.85,
-            "vipu": 3,
-            "vipu_perustelu": "Kohtalainen volatiliteetti (ATR 1.7 % hinnasta), SL 2.5 % etäisyys ja 43 päivän välinen tulosjulkistus vaativat matalan vivun.",
-            "rsi": 38.6,
-            "muutos": -2.18,
-            "sma200": 393.14,
-            "fundamentit": "Liikevaihdon ja EPS:n kasvu ovat negatiivisia (-0.608 ja -0.801), mutta operointi‑ ja nettomarginaalit ovat erittäin korkeat (0.789 ja 0.760). Trailing‑PE on 5.857 ja PEG 0.88, mikä viittaa aliarvostukseen, kun taas velka/oma‑pääoma on 11.575, mikä on huolestuttavaa.",
-            "dipin_syy": "Laskua todennäköisesti selittää viimeaikaiset Q3‑tuloksen heikkeneminen, kuten uutisissa mainitaan.",
-            "riskit": "Mahdollinen tulosjulkistuksen aiheuttama gap‑riski ja korkea velkaantuneisuus.",
-            "katalyytti": "Nousua voisi laukaista, jos markkinat tunnistavat alhaisen PE‑arvon ja vahvan vapaan kassavirran tai jos tulos yllättää positiivisesti."
+            "pisteet": 9,
+            "signaali_pvm": "2026-12-11",
+            "signaalihinta": 26.78,
+            "sl": 25.83,
+            "tp": 29.65,
+            "rr_signaali": 3.0,
+            "vipu": 5,
+            "vipu_perustelu": "Kohtalainen volatiliteetti (ATR 2.4 %), SL on 3.6 % etäisyydellä (≈1,5 × ATR) ja ei lähitulevia tulos- tai tapahtumariskejä.",
+            "rsi": 37.9,
+            "muutos": -2.88,
+            "sma200": 27.41,
+            "fundamentit": "Liikevaihdon kasvu 4,5 % ja EPS‑kasvu 7,5 % osoittavat vakaata kasvua; operatiivinen marginaali 52 % ja nettomarginaali 34,4 % kertovat vahvasta kannattavuudesta; forward‑PE 8,98 ja PEG 0.79 viittaavat aliarvostukseen.",
+            "dipin_syy": "Tekninen myyntipaine: RSI 37,9 (ylimyydytty) ja hinta 26,78 alapuolella 200‑päivän SMA:ta 27,41.",
+            "riskit": "Mahdollinen tulosylitys (48 pv seuraavaan tulokseen) ja makrotaloudellinen valuuttariski (dollari‑punnan liike).",
+            "katalyytti": "Positiivinen tulosyllätys tai korkojen nousu, joka nostaa osinkotuottoja, voisi ajaa kurssin voimakkaasti ylöspäin."
+        },
+        {
+            "ticker": "SAP.DE",
+            "sektori": "Technology",
+            "pisteet": 8,
+            "signaali_pvm": "2026-12-11",
+            "signaalihinta": 183.12,
+            "sl": 175.77,
+            "tp": 205.16,
+            "rr_signaali": 3.0,
+            "vipu": 7,
+            "vipu_perustelu": "ATR on vain 2,7 % ja SL on 4 % etäisyydellä, joten volatiliteetti on kohtuullinen eikä SL ole lähellä.",
+            "rsi": 37.1,
+            "muutos": -1.86,
+            "sma200": 168.16,
+            "fundamentit": "Liikevaihto- ja EPS-kasvu ovat noin 13 % vuodessa, operointi‑ ja nettomarginaalit 29 % ja 20 % sekä ROE 18 % osoittavat vahvaa kannattavuutta. Forward‑PE 21,7 ja PEG 3,69 viittaavat kohtuulliseen arvostukseen, ja velka/oma‑pääoma‑suhde on 22,8 %, mikä on alhainen.",
+            "dipin_syy": "Alhainen RSI (37,1) ja mahdollinen markkinasentimentin heikkeneminen SAP:iin liittyen (esim. \"SAP just gave investors something to think about\" uutisessa) selittävät laskua.",
+            "riskit": "1) EPS‑yllätyksen negatiivinen poikkeama (-9,3 %) voi herättää epävarmuutta. 2) Yö-aukkojen ja knock‑out‑rajan lähellä oleva volatiliteetti voi aktivoida SL:n.",
+            "katalyytti": "Positiivinen tulosraportti tai vahvistus analyytikoiden 243 €‑tavoitehinnasta voisi ajaa kurssin voimakkaasti ylöspäin."
         }
     ]
 }
